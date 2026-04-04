@@ -18,7 +18,7 @@ Students face significant challenges in making informed career decisions due to:
 
 ---
 
-## 💡 Solution Overview
+##  Solution Overview
 
 SARTHI provides:
 
@@ -32,18 +32,18 @@ It is a fully client-side web application, ensuring speed, privacy, and accessib
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-- 🎓 College Discovery (500+ colleges)  
-- 🔮 AI Placement Predictor (CTC range + probability)  
-- 📊 Score Oracle (GATE/CAT/CUET)  
-- ⚖️ Head-to-Head College Comparison  
-- 📰 Weekly Industry News  
-- 🎨 Interactive UI with Dark/Light mode and animations  
+-  College Discovery (500+ colleges)  
+-  AI Placement Predictor (CTC range + probability)  
+-  Score Oracle (GATE/CAT/CUET)  
+-  Head-to-Head College Comparison  
+-  Weekly Industry News  
+-  Interactive UI with Dark/Light mode and animations  
 
 ---
 
-## ⚙️ Technical Architecture
+##  Technical Architecture
 
 - Frontend: HTML, CSS, JavaScript  
 - Execution Model: Client-side processing (runs in browser)  
@@ -58,7 +58,7 @@ It is a fully client-side web application, ensuring speed, privacy, and accessib
 
 ---
 
-## 🛠 Implementation Details
+##  Implementation Details
 
 The system is divided into modular components:
 
@@ -81,7 +81,7 @@ The system is divided into modular components:
 ---
 
 
-## 📈 Impact
+##  Impact
 
 - Helps students make data-driven career decisions  
 - Improves placement readiness and planning  
@@ -90,18 +90,18 @@ The system is divided into modular components:
 
 ---
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
-- 🤖 AI Chatbot Integration for personalized guidance  
-- 🧠 Advanced Machine Learning Models for better accuracy and precision  
-- 🌐 Real-Time News Integration using APIs  
-- 📄 Resume Analyzer System  
-- 📱 Mobile Application (PWA)  
-- 🔗 API Integration for real placement and college data  
+-  AI Chatbot Integration for personalized guidance  
+-  Advanced Machine Learning Models for better accuracy and precision  
+-  Real-Time News Integration using APIs  
+-  Resume Analyzer System  
+-  Mobile Application (PWA)  
+-  API Integration for real placement and college data  
 
 ---
 
-## 👨‍💻 Team – Mind fuzzrs
+##  Team – Mind fuzzrs
 
 - **Pratik Raj** (Team Leader)  
 - **Rinku Soni**  
